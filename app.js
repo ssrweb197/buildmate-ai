@@ -26,15 +26,6 @@ renderToolCards();
 document.getElementById("tool-search").addEventListener("input",renderToolCards);
 document.querySelectorAll(".tool-filters button").forEach(button=>button.addEventListener("click",()=>{document.querySelector(".tool-filters button.active").classList.remove("active");button.classList.add("active");renderToolCards();}));
 
-const rates=[
-["OPC 53 Grade Cement","₹395–420","per 50 kg bag"],["PPC Cement","₹355–380","per 50 kg bag"],
-["TMT 8mm Fe500D","₹60–66","per kg"],["TMT 12mm Fe500D","₹58–64","per kg"],
-["TMT 16mm Fe500D","₹57–63","per kg"],["River Sand","₹1,500–2,000","per tonne"],
-["M-Sand","₹1,100–1,400","per tonne"],["20mm Aggregate","₹909–1,473","per tonne"],
-["Red Clay Brick","₹9–12","per piece"],["Fly Ash Brick","₹5–7","per piece"],["AAC Block 600×200×200","₹59–95","per piece"]
-];
-document.getElementById("ratesBox").innerHTML=`<div class="rates">${rates.map(r=>`<div class="rate"><div><b>${r[0]}</b><small>Hyderabad</small></div><strong>${r[1]}<small>${r[2]}</small></strong></div>`).join("")}</div>`;
-
 const modal=document.getElementById("modal"),calc=document.getElementById("calc");
 let activeTool="";
 function f(id,label,unit=""){return `<div class="field"><label>${label}${unit?" ("+unit+")":""}</label><input id="${id}" type="number" min="0" step="any"></div>`}
