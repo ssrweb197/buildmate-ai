@@ -17,7 +17,8 @@ function renderToolCards(){
  const query=document.getElementById("tool-search").value.trim().toLowerCase();
  const active=document.querySelector(".tool-filters button.active").dataset.filter;
  const filtered=tools.filter(t=>(active==="all"||toolGroups[t[1]]===active)&&(!query||t.join(" ").toLowerCase().includes(query)));
- cards.innerHTML=filtered.map(t=>'<article class="card"><h3>🔧 '+t[0]+'</h3><p>'+t[2]+'</p><button onclick="openCalc(\''+t[1]+'\')">Calculate →</button><a href="calculators/'+t[1]+'.html">Guide & details →</a></article>').join("");
+ const toolIcons={rcc:"🧱",brick:"🧱",plaster:"🪣",cost:"🏠",pcc:"🏗️",footing:"🧰",column:"🏢",beam:"📐",slab:"🏗️",flooring:"🪵",paint:"🎨",block:"🧱",excavation:"🚜",steel:"🔩",concrete:"🧪",area:"📏",stair:"🪜",slope:"📐",unit:"⚖️",mortar:"🪣",boq:"📋"};
+ cards.innerHTML=filtered.map(t=>'<article class="card bm-tool-card"><div class="bm-tool-top"><span class="bm-tool-icon">'+(toolIcons[t[1]]||"🛠️")+'</span><span class="bm-tool-tag">'+({concrete:"Concrete",masonry:"Masonry",measure:"Measurement",estimate:"Estimation"}[toolGroups[t[1]]])+'</span></div><h3>'+t[0]+'</h3><p>'+t[2]+'</p><div class="bm-tool-actions"><button class="bm-calculate-btn" onclick="openCalc(\\''+t[1]+'\\')">Calculate <span>→</span></button><a class="bm-guide-link" href="calculators/'+t[1]+'.html">Guide & details <span>↗</span></a></div></article>').join("");
  document.getElementById("tool-count").textContent=filtered.length+" of "+tools.length+" calculators shown";
  if(!filtered.length) cards.innerHTML='<div class="tool-empty">No matching calculator. Try another keyword or choose All tools.</div>';
 }
