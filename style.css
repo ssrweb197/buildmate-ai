@@ -88,3 +88,21 @@ header.top{position:sticky;top:0;z-index:1000;isolation:isolate;box-shadow:0 3px
 .bm-tool-card button:focus-visible,.bm-tool-card a:focus-visible{outline:3px solid #e5aa39;outline-offset:3px}
 @media(max-width:700px){#cards.grid{grid-template-columns:1fr;gap:15px}.bm-tool-card{min-height:0;padding:20px;border-radius:18px}.bm-tool-icon{width:48px;height:48px}.bm-tool-card h3{font-size:20px}.bm-tool-card p{font-size:15px;margin-bottom:17px}.bm-tool-actions{gap:11px}}
 @media(prefers-reduced-motion:reduce){.bm-tool-card,.bm-tool-card .bm-calculate-btn{transition:none}.bm-tool-card:hover,.bm-tool-card .bm-calculate-btn:hover{transform:none}}
+
+/* BuildMate AI footer — alternate premium layout */
+.bm-footer-v2{position:relative;isolation:isolate;overflow:hidden;margin:48px 0 0!important;padding:0!important;border:0!important;border-top:5px solid #25a5a0!important;border-radius:26px 26px 0 0;background:linear-gradient(125deg,#10233f 0%,#173d60 58%,#155b67 100%)!important;color:#eaf4ff!important;box-shadow:0 -12px 38px rgba(16,35,63,.08)}
+.bm-footer-v2 .bm-footer-glow{position:absolute;z-index:-1;width:320px;height:320px;right:-100px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(65,196,176,.25),transparent 70%);pointer-events:none}
+.bm-footer-v2 .bm-footer-inner{position:relative;max-width:1160px;margin:0 auto;padding:42px 6% 34px;display:grid;grid-template-columns:minmax(240px,1.1fr) minmax(0,1.9fr);gap:48px}
+.bm-footer-v2 .bm-footer-logo{display:inline-flex;align-items:center;gap:12px;color:#fff!important;text-decoration:none;font-size:24px;font-weight:850;letter-spacing:-.5px}
+.bm-footer-v2 .bm-footer-logo span{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;background:linear-gradient(140deg,#28b7a2,#2686bd);box-shadow:0 8px 22px rgba(26,176,164,.22);font-size:25px}
+.bm-footer-v2 .bm-footer-logo em{color:#73e0c9;font-style:normal}
+.bm-footer-v2 .bm-footer-brand p{max-width:360px;margin:17px 0;color:#c5d7e8;font-size:14px;line-height:1.85}
+.bm-footer-v2 .bm-footer-blog{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid rgba(126,224,201,.38);border-radius:11px;background:rgba(255,255,255,.07);color:#91ead8!important;font-size:13px;font-weight:750;text-decoration:none}
+.bm-footer-v2 .bm-footer-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.bm-footer-v2 .bm-footer-links h3{margin:8px 0 18px;color:#79dfd0;font-size:11px;font-weight:850;letter-spacing:1.1px}
+.bm-footer-v2 .bm-footer-links a{display:block;width:fit-content;margin:12px 0;color:#e0ebf5;font-size:13px;line-height:1.5;text-decoration:none;transition:color .2s,transform .2s}
+.bm-footer-v2 .bm-footer-links a:hover{color:#8ce8d5;text-decoration:none;transform:translateX(3px)}
+.bm-footer-v2 .bm-footer-bottom{max-width:1160px;margin:0 auto;padding:18px 6%;border-top:1px solid rgba(211,232,247,.18);display:flex;justify-content:space-between;gap:12px;color:#b9cddd;font-size:12px}
+.bm-footer-v2 .bm-footer-bottom b{color:#8ce8d5;font-weight:700}
+@media(max-width:760px){.bm-footer-v2{margin-top:34px!important;border-radius:21px 21px 0 0}.bm-footer-v2 .bm-footer-inner{grid-template-columns:1fr;gap:28px;padding:30px 6% 26px}.bm-footer-v2 .bm-footer-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}.bm-footer-v2 .bm-footer-links>div:last-child{grid-column:1/-1}.bm-footer-v2 .bm-footer-bottom{flex-direction:column;padding:16px 6%;gap:7px}.bm-footer-v2 .bm-footer-logo{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.bm-footer-v2 .bm-footer-links a{transition:none}.bm-footer-v2 .bm-footer-links a:hover{transform:none}}
