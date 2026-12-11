@@ -37,3 +37,16 @@
 @keyframes hook-sway{from{transform:translateX(-5px) rotate(-4deg)}to{transform:translateX(5px) rotate(4deg)}}
 @keyframes ground-glow{from{opacity:.65}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.blueprint-sun,.blueprint-building,.blueprint-crane,.blueprint-crane i,.blueprint-crane b,.blueprint-ground{animation:none!important}}
+
+/* BuildMate AI install app card */
+.bm-install-card{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:18px auto 22px;padding:17px 20px;max-width:1160px;border:1px solid #cbd9ec;border-radius:17px;background:linear-gradient(110deg,#eaf2ff 0%,#edf7ff 52%,#e9f7f1 100%);box-shadow:0 9px 26px rgba(16,35,63,.08)}
+.bm-install-copy{display:flex;align-items:center;gap:13px;min-width:0}
+.bm-install-mark{display:grid;place-items:center;flex:0 0 46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#10233f,#2476a8);color:#fff;font-size:24px}
+.bm-install-copy strong{display:block;color:#142b49;font-size:16px}
+.bm-install-copy small{display:block;color:#60748c;font-size:13px;margin-top:4px}
+.bm-install-actions{display:flex;gap:9px;flex-wrap:wrap}
+.bm-install-btn,.bm-install-help{border:0;border-radius:10px;padding:12px 17px;font-weight:800;font-size:14px;cursor:pointer}
+.bm-install-btn{background:linear-gradient(135deg,#14558c,#167b70);color:#fff;box-shadow:0 5px 14px rgba(20,85,140,.18)}
+.bm-install-help{background:#fff;color:#174d79;border:1px solid #c9d9e8}
+.bm-install-card[hidden]{display:none!important}
+@media(max-width:650px){.bm-install-card{margin:15px 14px 19px;padding:14px;align-items:flex-start;flex-direction:column}.bm-install-copy strong{font-size:15px}.bm-install-actions{width:100%}.bm-install-actions button{flex:1}}
