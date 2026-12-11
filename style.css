@@ -50,3 +50,22 @@
 .bm-install-help{background:#fff;color:#174d79;border:1px solid #c9d9e8}
 .bm-install-card[hidden]{display:none!important}
 @media(max-width:650px){.bm-install-card{margin:15px 14px 19px;padding:14px;align-items:flex-start;flex-direction:column}.bm-install-copy strong{font-size:15px}.bm-install-actions{width:100%}.bm-install-actions button{flex:1}}
+
+/* Professional BuildMate AI footer */
+.bm-footer{max-width:none!important;margin:42px 0 0!important;padding:0!important;background:#10233f;color:#dbe7f5;border-top:4px solid #2186b8}
+.bm-footer-inner{max-width:1100px;margin:0 auto;padding:42px 6% 32px;display:grid;grid-template-columns:minmax(230px,1.05fr) minmax(0,1.8fr);gap:42px}
+.bm-footer-brand{max-width:360px}
+.bm-footer-logo{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:22px;font-weight:800}
+.bm-footer-logo span{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#1976b8,#20a18a);font-size:22px}
+.bm-footer-brand p{color:#b8c9dc;font-size:14px;line-height:1.8;margin:15px 0}
+.bm-footer-blog{display:inline-flex;gap:8px;align-items:center;color:#8ed7f5;text-decoration:none;font-size:14px;font-weight:700}
+.bm-footer-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.bm-footer-links h3{margin:5px 0 14px;color:#fff;font-size:14px;letter-spacing:.5px}
+.bm-footer-links a{display:block;width:fit-content;margin:10px 0;color:#c4d3e4;text-decoration:none;font-size:13px;line-height:1.5;transition:color .2s}
+.bm-footer-links a:hover,.bm-footer-blog:hover{color:#7ee0c0;text-decoration:underline}
+.bm-footer-bottom{max-width:1100px;margin:0 auto;padding:17px 6%;border-top:1px solid #29415e;display:flex;justify-content:space-between;gap:12px;color:#aebfd2;font-size:12px}
+.bm-footer a:focus-visible,.top a:focus-visible{outline:3px solid #f5c451;outline-offset:4px;border-radius:4px}
+/* Keep the primary site header visible while users scroll */
+header.top{position:sticky;top:0;z-index:1000;isolation:isolate;box-shadow:0 3px 14px rgba(9,25,45,.16);padding-top:max(14px,env(safe-area-inset-top))}
+@media(max-width:700px){.bm-footer-inner{grid-template-columns:1fr;gap:25px;padding:30px 6% 24px}.bm-footer-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.bm-footer-bottom{flex-direction:column;padding:15px 6%;gap:5px}header.top{padding-left:5%;padding-right:5%}}
+@media(prefers-reduced-motion:reduce){.bm-footer-links a{transition:none}}
